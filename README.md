@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+## - 🔭 I’m currently working on learning and upskilling myself.
+## - 🌱 I’m currently studying Cyber Security with The Open University
+## - ⚡ Fun fact: My second job in tech support was part of a pretty interesting sector within the agricultural industry 🐮
 <!--
 **ConnorL26/ConnorL26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
